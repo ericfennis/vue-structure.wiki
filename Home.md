@@ -1,4 +1,4 @@
-
+![Vue Structure Logo](https://user-images.githubusercontent.com/11825403/47913201-848e1000-de9b-11e8-8c51-8d269bdf4ca1.png)
 # Vue Structure
 An project boilerplate for Vue.js made for Vue CLI. Clean code structure to speed up your development time. No more wasting time for setting up Vue projects.
 
